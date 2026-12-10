@@ -15,7 +15,8 @@ export default {
     momo: 'Creator of Momo For Writers',
     seeWorks: 'see my works',
     aboutMe: 'about me',
-    seeExperience: 'see my experience'
+    seeExperience: 'see my experience',
+    experience: 'years of experience'
   },
   journey: {
     title: 'My Journey',
@@ -24,7 +25,7 @@ export default {
     introBefore: "I'm a",
     introRole: 'Full Stack Software Engineer',
     introAfter:
-      'with 12+ years of experience building products end to end, from UX/UI design and front end to APIs, databases, infrastructure, and desktop apps. I founded Creative Olympus, where I build and sell Momo, a desktop writing app with paying users, and work with VFX, games, and creative studios, turning slow, manual workflows into tools people rely on every day.',
+      'with {years}+ years of experience building products end to end, from UX/UI design and front end to APIs, databases, infrastructure, and desktop apps. I founded Creative Olympus, where I build and sell Momo, a desktop writing app with paying users, and work with VFX, games, and creative studios, turning slow, manual workflows into tools people rely on every day.',
     studying:
       "I'm currently pursuing a postgraduate degree in Applied AI Software Engineering.",
     highlightsTitle: 'Some highlights:',
@@ -59,6 +60,7 @@ export default {
       role: 'Novelist',
       craft: 'Craft author',
       genres: 'Drama in its many faces',
+      academy: 'Member of the Guarulhos Academy of Letters',
       seeBooks: 'see my books',
       seeAbout: 'about the author',
       booksSold: 'physical books sold since 2025'
@@ -96,6 +98,11 @@ export default {
           title: 'Entre Palavras & Páginas',
           text: 'Guest author at the 1st Entre Palavras & Páginas literary meetup at ParqueShopping Maia, an open conversation with readers.',
           alt: 'Poster for the Entre Palavras & Páginas meetup with C.H. Blacksmith'
+        },
+        academy: {
+          date: 'December 2026',
+          title: 'Academia Guarulhense de Letras',
+          text: 'I was elected a full member of the Guarulhos Academy of Letters, in chair no. 7, whose patron is Clovis Domingues. The inauguration ceremony is on December 17, 2026.'
         }
       }
     },

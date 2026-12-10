@@ -9,7 +9,7 @@
 import { defineComponent } from 'vue'
 
 // Atualize aqui conforme as vendas de livros físicos do C.H. Blacksmith
-export const BOOKS_SOLD = 1201
+export const BOOKS_SOLD = 2234
 
 const DURATION = 1800
 

@@ -9,26 +9,49 @@ const jobs: Array<Job> = [
     date: `Dez 2021 - Atual (${workPeriod('2021-12-16', null, 'pt-BR')})`,
     jobDescription: {
       description:
-        'Minha empresa de software. Por meio dela, desenvolvo e comercializo o Momo, meu produto próprio, e atendo estúdios e empresas como prestador de serviços. É por isso que, desde 2021, trabalho com mais de um cliente ao mesmo tempo.',
+        'Empresa de software que fundei. Por ela, desenvolvo e vendo meus próprios produtos, o Momo e o Dédalo, e atendo estúdios e empresas como prestador de serviços, por isso os períodos dos clientes se sobrepõem.',
       clients: [
+        {
+          name: 'PUC-Rio Tecgraf',
+          tag: 'cliente atual',
+          role: 'Software Engineer',
+          date: 'Dez 2026 - Atual',
+          highlights: [
+            'Melhoro o código e a escalabilidade de um produto voltado à saúde, formado por 4 projetos em React, TypeScript e Tailwind CSS.',
+            'Desenvolvo a API back-end em Node.js, com Drizzle ORM e PostgreSQL.',
+            'Criei e mantenho o design system do produto.'
+          ]
+        },
         {
           name: 'Momo',
           tag: 'produto próprio',
           role: 'Founder, Engineer e Designer',
           date: '2022 - Atual',
           highlights: [
-            'Criei do zero um aplicativo desktop para escritores, que guarda os textos no próprio computador, e o transformei em um produto comercial com usuários pagantes.',
-            'Aplicativo em Tauri 2 (Rust), React e TypeScript, disponível para Windows (na Microsoft Store), macOS e Linux.',
-            'Momo Draft, o aplicativo para iOS e Android (Tauri 2), com sincronização criptografada de ponta a ponta com o computador.',
-            'API em Django 5, DRF e PostgreSQL, responsável por contas, licenças, pagamentos (Stripe e Mercado Pago) e distribuição de versões.',
-            'Site de vendas com checkout e tradução para 3 idiomas (React, TailwindCSS e Framer Motion).'
+            'Criei do zero um app desktop para escritores, que guarda os textos no próprio computador, e o transformei em um produto com usuários pagantes.',
+            'Desenvolvi o app em Tauri 2 (Rust), React e TypeScript para Windows (Microsoft Store), macOS e Linux.',
+            'Lancei o Momo Draft para iOS e Android (Tauri 2), com sincronização criptografada de ponta a ponta com o computador.',
+            'Construí a API em Django 5, DRF e PostgreSQL: contas, licenças, pagamentos (Stripe e Mercado Pago) e distribuição de versões.',
+            'Fiz o site de vendas com checkout em 3 idiomas (React, Tailwind CSS e Framer Motion).'
+          ]
+        },
+        {
+          name: 'Dédalo',
+          tag: 'produto próprio',
+          role: 'Founder, Engineer e Designer',
+          date: '2026 - Atual',
+          highlights: [
+            'Criei um app desktop em Rust puro que diagrama livros impressos e exporta o miolo pronto para a gráfica ou para a impressão sob demanda.',
+            'Usei um motor de composição só (Typst) para a tela e para o PDF, e um teste garante que o preview e o arquivo final têm as mesmas páginas.',
+            'Construí a interface nativa em GPUI para macOS, Windows e Linux, com atualização automática no Mac e licença vendida no site do Momo.',
+            'Fiz a importação de projetos do Momo, que chegam com capítulos, seções e capa já montados.'
           ]
         },
         {
           name: 'Roof Studio',
-          tag: 'cliente principal',
+          tag: 'estúdio de animação',
           role: 'Software Engineer | Pipeline Technical Director',
-          date: 'Nov 2021 - Atual',
+          date: 'Nov 2021 - Dez 2026 (5 anos e 2 meses)',
           highlights: [
             'Projetei e desenvolvi a pipeline de produção 3D do estúdio, integrando o ShotGrid (Autodesk Flow Production Tracking) a aplicações próprias e plugins para Maya.',
             'Migrei a infraestrutura para um ambiente remoto de baixo custo, o que permitiu o trabalho remoto com segurança, antes restrito ao escritório.',

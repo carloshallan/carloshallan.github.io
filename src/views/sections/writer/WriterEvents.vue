@@ -8,6 +8,7 @@
       <ul class="highlights">
         <li v-for="item in highlights" :key="item.key" class="highlight">
           <img
+            v-if="item.image"
             :src="`/writer/events/${item.image}.webp`"
             :alt="$t(`writer.events.items.${item.key}.alt`)"
             loading="lazy"
@@ -47,8 +48,10 @@ export default defineComponent({
   data: () => ({
     highlights: [
       { key: 'award', image: 'mencao-honrosa' },
-      { key: 'talk', image: 'entre-palavras-e-paginas' }
-    ],
+      { key: 'talk', image: 'entre-palavras-e-paginas' },
+      // Sem foto até a posse; o card mostra só o texto
+      { key: 'academy', image: '' }
+    ] as { key: string; image: string }[],
     // Fotos dos eventos do mídia kit, em mosaico
     photos: Array.from(
       { length: 25 },

@@ -13,6 +13,8 @@
           <span>{{ $t('writer.hero.craft') }}</span>
           <span class="separator"> · </span>
           <span>{{ $t('writer.hero.genres') }}</span>
+          <span class="separator"> · </span>
+          <span class="green">{{ $t('writer.hero.academy') }}</span>
         </div>
       </div>
       <div v-else class="titleGroup">
@@ -27,6 +29,10 @@
           <span class="separator"> · </span>
           <span class="light-purple">{{ $t('hero.momo') }}</span>
         </div>
+        <p class="experience">
+          <strong>{{ experienceYears() }}+</strong>
+          {{ $t('hero.experience') }}
+        </p>
       </div>
       <div v-if="writerMode" class="buttonGroup">
         <Button :click="() => scrollTo('books')">
@@ -65,12 +71,13 @@ import ProfileSwitch from '@/components/ProfileSwitch.vue'
 import Button from '@/components/Button.vue'
 import MouseIcon from '@/components/icons/Mouse.vue'
 import { writerMode } from '@/composables/writerMode'
+import { experienceYears } from './jobs'
 
 export default defineComponent({
   name: 'Presentation',
   components: { Section, ProfileSwitch, Button, MouseIcon },
   setup() {
-    return { writerMode }
+    return { writerMode, experienceYears }
   },
   methods: {
     scrollTo(id: string) {
@@ -93,6 +100,18 @@ export default defineComponent({
 
   .titleGroup
     text-align center
+
+  // Terceira linha, abaixo do subtítulo
+  .experience
+    margin 0
+    padding 0
+    font-size inherit
+    color yellow
+    FiraCode()
+
+    strong
+      color yellow
+      font-size 1.2em
 
   .subtitle
     text-align center

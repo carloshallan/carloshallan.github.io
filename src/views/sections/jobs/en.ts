@@ -8,8 +8,19 @@ const jobs: Array<Job> = [
     date: `Dec 2021 - Present (${workPeriod('2021-12-16', null, 'en')})`,
     jobDescription: {
       description:
-        'My own software company (Brazilian PJ). Through it I build and sell my own product, Momo, and work as a contractor for studios and companies — which is why my client work since 2021 overlaps.',
+        'Software company I founded (Brazilian PJ). Through it I build and sell my own products, Momo and Dédalo, and work as a contractor for studios and companies, which is why the client periods overlap.',
       clients: [
+        {
+          name: 'PUC-Rio Tecgraf',
+          tag: 'current client',
+          role: 'Software Engineer',
+          date: 'Dec 2026 - Present',
+          highlights: [
+            'Improving the codebase and scalability of a healthcare product made up of 4 projects in React, TypeScript, and Tailwind CSS.',
+            'Developing the back-end API in Node.js with Drizzle ORM and PostgreSQL.',
+            'Created and maintain the product’s design system.'
+          ]
+        },
         {
           name: 'Momo',
           tag: 'own product',
@@ -17,17 +28,29 @@ const jobs: Array<Job> = [
           date: '2022 - Present',
           highlights: [
             'Took a local-first desktop app for novelists from zero to a commercial product with paying users.',
-            'Tauri 2 (Rust) + React + TypeScript app for Windows (Microsoft Store), macOS, and Linux.',
-            'Momo Draft, the companion app for iOS and Android (Tauri 2), with end-to-end encrypted sync to the desktop.',
-            'Django 5 + DRF + PostgreSQL API for accounts, licensing, payments (Stripe and Mercado Pago), and releases.',
-            'Marketing website with checkout and i18n in 3 languages (React, TailwindCSS, Framer Motion).'
+            'Built the app in Tauri 2 (Rust), React, and TypeScript for Windows (Microsoft Store), macOS, and Linux.',
+            'Shipped Momo Draft for iOS and Android (Tauri 2), with end-to-end encrypted sync to the desktop.',
+            'Built the Django 5, DRF, and PostgreSQL API for accounts, licensing, payments (Stripe and Mercado Pago), and releases.',
+            'Built the marketing website with checkout in 3 languages (React, Tailwind CSS, Framer Motion).'
+          ]
+        },
+        {
+          name: 'Dédalo',
+          tag: 'own product',
+          role: 'Founder, Engineer, and Designer',
+          date: '2026 - Present',
+          highlights: [
+            'Created a desktop app in pure Rust that lays out printed books and exports the interior ready for the printer or print-on-demand.',
+            'Used a single composition engine (Typst) for the screen and the PDF, so a test guarantees that the preview and the final file have the same pages.',
+            'Built the native UI in GPUI for macOS, Windows, and Linux, with auto-updates on the Mac and a license sold on the Momo website.',
+            'Built the import of Momo projects, which arrive with chapters, sections, and cover already in place.'
           ]
         },
         {
           name: 'Roof Studio',
-          tag: 'main client',
+          tag: 'animation studio',
           role: 'Software Engineer | Pipeline Technical Director',
-          date: 'Nov 2021 - Present',
+          date: 'Nov 2021 - Dec 2026 (5 years and 2 months)',
           highlights: [
             'Designed and built the 3D production pipeline, integrating ShotGrid (Autodesk Flow Production Tracking) with custom apps and Maya plugins.',
             'Moved the studio to a low-cost remote infrastructure, enabling secure remote work that was previously limited to the office.',

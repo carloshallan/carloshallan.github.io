@@ -17,7 +17,8 @@ const ptBR: typeof en = {
     momo: 'Criador do Momo para Escritores',
     seeWorks: 'ver meus trabalhos',
     aboutMe: 'sobre mim',
-    seeExperience: 'ver minha experiência'
+    seeExperience: 'ver minha experiência',
+    experience: 'anos de experiência'
   },
   journey: {
     title: 'Minha Jornada',
@@ -26,7 +27,7 @@ const ptBR: typeof en = {
     introBefore: 'Sou',
     introRole: 'Engenheiro de Software Full Stack',
     introAfter:
-      'com mais de 12 anos de experiência criando produtos completos, do design de UX/UI e do front-end até APIs, bancos de dados, infraestrutura e aplicativos desktop. Fundei a Creative Olympus, onde crio e vendo o Momo, um aplicativo desktop para escritores com usuários pagantes, e atendo estúdios de VFX, games e criação, transformando processos manuais em ferramentas do dia a dia.',
+      'com mais de {years} anos de experiência criando produtos completos, do design de UX/UI e do front-end até APIs, bancos de dados, infraestrutura e aplicativos desktop. Fundei a Creative Olympus, onde crio e vendo o Momo, um aplicativo desktop para escritores com usuários pagantes, e atendo estúdios de VFX, games e criação, transformando processos manuais em ferramentas do dia a dia.',
     studying:
       'Atualmente faço pós-graduação em Engenharia de Software em IA Aplicada.',
     highlightsTitle: 'Alguns destaques:',
@@ -61,6 +62,7 @@ const ptBR: typeof en = {
       role: 'Escritor',
       craft: 'Autor artesão',
       genres: 'Drama em suas várias faces',
+      academy: 'Membro da Academia Guarulhense de Letras',
       seeBooks: 'ver meus livros',
       seeAbout: 'sobre o autor',
       booksSold: 'livros físicos vendidos desde 2025'
@@ -98,6 +100,11 @@ const ptBR: typeof en = {
           title: 'Entre Palavras & Páginas',
           text: 'Fui o autor convidado do 1º Encontro Literário Entre Palavras & Páginas, no ParqueShopping Maia, num bate-papo aberto ao público.',
           alt: 'Cartaz do encontro Entre Palavras & Páginas com C.H. Blacksmith'
+        },
+        academy: {
+          date: 'Dezembro de 2026',
+          title: 'Academia Guarulhense de Letras',
+          text: 'Fui aprovado como membro efetivo da Academia Guarulhense de Letras, na cadeira nº 7, que tem como patrono Clovis Domingues. A posse é em 17 de dezembro de 2026.'
         }
       }
     },

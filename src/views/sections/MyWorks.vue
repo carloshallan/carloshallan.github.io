@@ -17,7 +17,7 @@
         <p>
           {{ $t('journey.introBefore') }}
           <strong>{{ $t('journey.introRole') }}</strong>
-          {{ $t('journey.introAfter') }}
+          {{ $t('journey.introAfter', { years }) }}
           {{ $t('journey.studying') }}
         </p>
         <p>{{ $t('journey.highlightsTitle') }}</p>
@@ -48,12 +48,14 @@
 import { defineComponent } from 'vue'
 import Section from '@/layouts/SectionLayout.vue'
 import Button from '@/components/Button.vue'
+import { experienceYears } from './jobs'
 
 export default defineComponent({
   name: 'MyWorks',
   components: { Section, Button },
   data() {
     return {
+      years: experienceYears(),
       highlights: ['momo', 'pipelines', 'business', 'desktop'],
       techStack: [
         'Python (Flask, Django, PySide6, SQLAlchemy)',
