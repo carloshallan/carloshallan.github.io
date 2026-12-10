@@ -200,7 +200,9 @@ body
 .blogGallery
   display: flex
   flex-direction column
-  flex-wrap: wrap
+  // nowrap: em coluna com altura automática o wrap não quebra nada, e faz o
+  // Chrome errar a altura da galeria quando uma legenda quebra em duas linhas
+  flex-wrap: nowrap
   justify-content: center
   gap: 30px
   font-style italic
@@ -216,6 +218,21 @@ body
 
     .fullWidth
       max-width 900px
+
+  // Imagens em retrato (telas de celular) lado a lado, cada uma com sua legenda
+  .portraitPair
+    display flex
+    justify-content center
+    align-items flex-start
+    gap 30px
+
+    > div
+      flex 1
+      min-width 0
+      max-width 340px
+
+      .Media
+        margin-bottom 15px
 
   .buttonGroup
     display: flex
@@ -248,6 +265,10 @@ body
   .blogGallery
     .button
       margin: 10px 0
+
+    .portraitPair
+      gap 12px
+      font-size 16px
 
 
   .buttonGroup

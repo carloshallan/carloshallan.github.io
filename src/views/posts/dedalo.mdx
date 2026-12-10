@@ -1,0 +1,75 @@
+import PostHeader from '@/components/PostHeader'
+import Media from '@/components/Media'
+import Button from '@/components/Button'
+
+<PostHeader
+  title="Print-ready Book Layout, in Pure Rust"
+  snippet="A desktop app that lays out the interior of printed books: the writer sets the editorial rules, and the engine composes every page of the PDF that goes to the printer."
+  projectName="Dédalo"
+  imageName="dedalo/dedalo-banner.jpg"
+  date="2026 - Present"
+  order="1.5"
+  featured="true"
+  stack="(Rust, Typst, GPUI, Django)"
+/>
+
+## In short
+
+Dédalo is the book layout app of the <a href="#/work/momo">Momo</a> ecosystem: it turns a manuscript into the **interior of a printed book**, the PDF that goes to the printer or to print-on-demand services such as KDP. It is sold with a lifetime license for **macOS, Windows, and Linux**.
+
+- **Role**: founder and sole engineer, covering product, design, the composition engine, the native UI, licensing, and releases.
+- **Scale of the work**: from the first commit in August 2026 to version 1.0 in late November 2026, with almost 800 automated tests.
+- **Business model**: a lifetime license for every 1.x version, with a discount for Momo customers, bought on the Momo website with the same account.
+
+<div class="blogGallery">
+  <div class="buttonGroup">
+    <Button href="https://momoparaescritores.com.br/dedalo" target="_blank">
+      Visit the Dédalo website
+    </Button>
+  </div>
+</div>
+
+## The problem
+
+After writing a book in Momo, writers who print their own books still had to lay out the interior in a tool like InDesign: dragging text boxes, threading frames, and fixing every page by hand. It is slow, it takes training, and one change in chapter 2 can break everything after it.
+
+So Dédalo is **not an InDesign**. The writer doesn't place blocks on the page. They declare editorial rules, such as "14 × 21 cm", "20 mm inner margin", or "chapters open on an odd page", and the engine decides where every line falls. Change a rule, and the whole book is composed again.
+
+## The product
+
+<div class="blogGallery">
+  <Media src="/work/dedalo/board.webp" alt="Dédalo: the artboard" />
+  {'The artboard, with the pages as they will be printed and the book settings on the side.'}
+  <Media src="/work/dedalo/split.webp" alt="Dédalo: text and pages side by side" />
+  {'The manuscript and the composed pages side by side.'}
+  <Media src="/work/dedalo/templates.webp" alt="Dédalo: templates" />
+  {'Eleven templates, each one composed for real at the chosen size.'}
+  <Media src="/work/dedalo/preflight.webp" alt="Dédalo: print check" />
+  {'The print check, with widows, orphans, loose lines, and margins grouped by type, each with its pages and a one-click fix.'}
+  <Media src="/work/dedalo/export.webp" alt="Dédalo: export" />
+  {'Export presets for the print shop, print-on-demand, archiving, and promotion.'}
+</div>
+
+Main features:
+
+- **Templates and styles**: eleven ready-made looks, from classic novel to poetry, that work at any size, and switching one never touches the text
+- **Chapter openings**: title position, images, and ornaments for all chapters or just one
+- **Generated front matter**: half title, title page, copyright, table of contents, and colophon with the right numbering
+- **Book typography**: small caps in any font, old-style figures, drop caps, curly quotes, and Google Fonts packed inside the book file
+- **Images and shapes on the page**, resized and moved by dragging
+- **Print check** before exporting, and the spine width for the chosen paper
+- **Momo import**: the project arrives with the most advanced version of the text, the chapter order, the sections, and the cover, and Word and LibreOffice files open too
+
+## Engineering
+
+**One engine, one truth.** A layout app does two things: show pages on screen and generate a PDF. Using HTML for the screen and a PDF generator for the export means two renderers, and the second always disagrees with the first: the writer sees 312 pages and the printer gets 314. Dédalo composes the book **once**, with **Typst** embedded as a Rust library, and both the preview and the PDF come out of that single pass. A test locks this in.
+
+**Why not the web stack.** Momo is a Tauri app, but Tauri's webview is a different layout engine on each system, so the same book would break lines differently on a Mac and on Windows. Paged.js had stalled, and bundling a Chromium would add around 150 MB and dozens of binaries to notarize. Typst already has the book primitives (bleed, binding, inner and outer margins, odd-page breaks) and paragraph-level line breaking, which is the visible difference between a typeset book and an exported document.
+
+**Pure Rust, native UI.** The core composes, checks, and exports the book, and the interface is native, built with **GPUI**, the UI framework behind the Zed editor. Releases ship for macOS (Apple Silicon and Intel), Windows, and Linux (.deb, .rpm, and AppImage), and the Mac app updates itself.
+
+**Shared account and license.** Dédalo signs in with the Momo account through the browser, and the license is checked against the same **Django** API that runs Momo, so a purchase or a refund reaches the app the next time it opens. Without internet, it keeps working for 30 days.
+
+## Impact
+
+Dédalo closes the loop of the Momo ecosystem: a writer can plan, write, and revise a book in Momo, draft it on the phone with <a href="#/work/momo-draft">Momo Draft</a>, and send the interior to the printer from Dédalo, without leaving their own computer. Printed books on sale have already been laid out in it.

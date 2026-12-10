@@ -91,7 +91,8 @@ export default defineComponent({
       })
 
       return posts.sort(
-        (a: Post, b: Post) => parseInt(a.order) - parseInt(b.order)
+        // Number, e não parseInt, para aceitar ordens como 1.5 entre dois trabalhos
+        (a: Post, b: Post) => Number(a.order) - Number(b.order)
       )
     }
   }

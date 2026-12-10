@@ -1,0 +1,75 @@
+import PostHeader from '@/components/PostHeader'
+import Media from '@/components/Media'
+import Button from '@/components/Button'
+
+<PostHeader
+  title="Diagramação de livro impresso, em Rust puro"
+  snippet="Um app desktop que diagrama o miolo de livros impressos: quem escreve define as regras editoriais, e o motor compõe cada página do PDF que vai para a gráfica."
+  projectName="Dédalo"
+  imageName="dedalo/dedalo-banner.jpg"
+  date="2026 - Atual"
+  order="1.5"
+  featured="true"
+  stack="(Rust, Typst, GPUI, Django)"
+/>
+
+## Em resumo
+
+O Dédalo é o app de diagramação do ecossistema do <a href="#/work/momo">Momo</a>: ele transforma um manuscrito no **miolo de um livro impresso**, o PDF que vai para a gráfica ou para serviços de impressão sob demanda, como o KDP. É vendido com licença vitalícia para **macOS, Windows e Linux**.
+
+- **Papel**: fundador e único engenheiro, responsável por produto, design, motor de composição, interface nativa, licenças e publicação das versões.
+- **Tamanho do trabalho**: do primeiro commit, em agosto de 2026, à versão 1.0, no fim de novembro de 2026, com quase 800 testes automatizados.
+- **Modelo de negócio**: licença vitalícia para todas as versões 1.x, com desconto para quem tem o Momo, comprada no site do Momo com a mesma conta.
+
+<div class="blogGallery">
+  <div class="buttonGroup">
+    <Button href="https://momoparaescritores.com.br/dedalo" target="_blank">
+      Visitar o site do Dédalo
+    </Button>
+  </div>
+</div>
+
+## O problema
+
+Depois de escrever um livro no Momo, quem imprime os próprios livros ainda precisava diagramar o miolo numa ferramenta como o InDesign: arrastar caixas de texto, encadear quadros e ajustar cada página à mão. É lento, exige treino, e uma mudança no capítulo 2 pode desmontar tudo o que vem depois.
+
+Por isso o Dédalo **não é um InDesign**. Ninguém posiciona blocos na página. Quem escreve declara regras editoriais, como "14 × 21 cm", "margem interna de 20 mm" ou "capítulo abre em página ímpar", e o motor decide onde cada linha cai. Mudou uma regra, o livro inteiro é composto de novo.
+
+## O produto
+
+<div class="blogGallery">
+  <Media src="/work/dedalo/board.webp" alt="Dédalo: a prancheta" />
+  {'A prancheta, com as páginas como vão ser impressas e as configurações do livro ao lado.'}
+  <Media src="/work/dedalo/split.webp" alt="Dédalo: texto e páginas lado a lado" />
+  {'O manuscrito e as páginas compostas lado a lado.'}
+  <Media src="/work/dedalo/templates.webp" alt="Dédalo: modelos" />
+  {'Onze modelos, cada um composto de verdade no tamanho escolhido.'}
+  <Media src="/work/dedalo/preflight.webp" alt="Dédalo: verificar para impressão" />
+  {'Verificar para impressão: viúvas, órfãs, espaços largos e margens agrupados por tipo, cada um com as páginas e a correção num clique.'}
+  <Media src="/work/dedalo/export.webp" alt="Dédalo: exportar" />
+  {'Escolhas prontas de exportação para a gráfica, a impressão sob demanda, o arquivo e a divulgação.'}
+</div>
+
+Principais funcionalidades:
+
+- **Modelos e estilos**: onze visuais prontos, do romance clássico à poesia, que servem em qualquer tamanho, e trocar de modelo nunca mexe no texto
+- **Aberturas de capítulo**: posição do título, imagens e ornamentos para todos os capítulos ou só para um
+- **Páginas pré-textuais geradas**: falsa folha de rosto, folha de rosto, créditos, sumário e colofão, com a numeração certa
+- **Tipografia de livro**: versalete em qualquer fonte, algarismos de texto, capitular, aspas curvas e as fontes do Google Fonts dentro do arquivo do livro
+- **Imagens e formas na página**, com tamanho e lugar mudados ao arrastar
+- **Verificação para impressão** antes de exportar, e a largura da lombada para o papel escolhido
+- **Importação do Momo**: o projeto chega com a versão mais adiantada do texto, a ordem dos capítulos, as seções e a capa, e arquivos do Word e do LibreOffice também abrem
+
+## Engenharia
+
+**Um motor, uma verdade.** Um app de diagramação faz duas coisas: mostra páginas na tela e gera um PDF. Usar HTML na tela e um gerador de PDF na exportação são dois renderizadores, e o segundo sempre discorda do primeiro: o autor vê 312 páginas e a gráfica recebe 314. O Dédalo compõe o livro **uma vez só**, com o **Typst** embarcado como biblioteca Rust, e o preview e o PDF saem dessa mesma passagem. Um teste garante isso.
+
+**Por que não a web.** O Momo é um app em Tauri, mas o webview do Tauri é um motor de layout diferente em cada sistema, e o mesmo livro quebraria as linhas de um jeito no Mac e de outro no Windows. O Paged.js tinha parado, e embarcar um Chromium somaria uns 150 MB e dezenas de binários para notarizar. O Typst já tem as primitivas do livro (sangria, encadernação, margens interna e externa, quebra para página ímpar) e quebra de linha por parágrafo, que é a diferença visível entre um livro diagramado e um documento exportado.
+
+**Rust puro, interface nativa.** O núcleo compõe, verifica e exporta o livro, e a interface é nativa, feita com **GPUI**, o framework de interface do editor Zed. As versões saem para macOS (Apple Silicon e Intel), Windows e Linux (.deb, .rpm e AppImage), e o app do Mac se atualiza sozinho.
+
+**Conta e licença compartilhadas.** O Dédalo entra com a conta do Momo pelo navegador, e a licença é conferida na mesma API em **Django** do Momo, então uma compra ou um reembolso chega ao app na abertura seguinte. Sem internet, ele continua abrindo por 30 dias.
+
+## Impacto
+
+O Dédalo fecha o ciclo do ecossistema do Momo: dá para planejar, escrever e revisar um livro no Momo, rascunhar no celular com o <a href="#/work/momo-draft">Momo Draft</a> e mandar o miolo para a gráfica pelo Dédalo, sem sair do próprio computador. Já há livros impressos e à venda diagramados nele.
