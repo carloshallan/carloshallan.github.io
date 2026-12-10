@@ -19,7 +19,7 @@ const jobs: Array<Job> = [
           highlights: [
             'Melhoro o código e a escalabilidade de um produto voltado à saúde, formado por 4 projetos em React, TypeScript e Tailwind CSS.',
             'Desenvolvo a API back-end em Node.js, com Drizzle ORM e PostgreSQL.',
-            'Criei e mantenho o design system do produto.'
+            'Criei o design system do produto.'
           ]
         },
         {
@@ -28,7 +28,7 @@ const jobs: Array<Job> = [
           role: 'Founder, Engineer e Designer',
           date: '2022 - Atual',
           highlights: [
-            'Criei do zero um app desktop para escritores, que guarda os textos no próprio computador, e o transformei em um produto com usuários pagantes.',
+            'Criei do zero um app desktop para escritores, que guarda os textos no próprio computador, e o transformei em um produto com 222 usuários, entre eles clientes pagantes.',
             'Desenvolvi o app em Tauri 2 (Rust), React e TypeScript para Windows (Microsoft Store), macOS e Linux.',
             'Lancei o Momo Draft para iOS e Android (Tauri 2), com sincronização criptografada de ponta a ponta com o computador.',
             'Construí a API em Django 5, DRF e PostgreSQL: contas, licenças, pagamentos (Stripe e Mercado Pago) e distribuição de versões.',
@@ -183,7 +183,7 @@ const jobs: Array<Job> = [
         },
         {
           description:
-            'Unitecnologia (Mar 2014 - Set 2014): Suporte Técnico de TI e Desenvolvedor Júnior. Fazia suporte, treinamento de clientes e manutenção de banco de dados.'
+            'Unitecnologia (Mar 2014 - Set 2014): Suporte Técnico de TI. Fazia suporte, treinamento de clientes e manutenção de banco de dados.'
         },
         {
           description:

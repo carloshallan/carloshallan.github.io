@@ -18,7 +18,7 @@ const jobs: Array<Job> = [
           highlights: [
             'Improving the codebase and scalability of a healthcare product made up of 4 projects in React, TypeScript, and Tailwind CSS.',
             'Developing the back-end API in Node.js with Drizzle ORM and PostgreSQL.',
-            'Created and maintain the product’s design system.'
+            'Created the product’s design system.'
           ]
         },
         {
@@ -27,7 +27,7 @@ const jobs: Array<Job> = [
           role: 'Founder, Engineer, and Designer',
           date: '2022 - Present',
           highlights: [
-            'Took a local-first desktop app for novelists from zero to a commercial product with paying users.',
+            'Took a local-first desktop app for novelists from zero to a commercial product with 222 users, including paying customers.',
             'Built the app in Tauri 2 (Rust), React, and TypeScript for Windows (Microsoft Store), macOS, and Linux.',
             'Shipped Momo Draft for iOS and Android (Tauri 2), with end-to-end encrypted sync to the desktop.',
             'Built the Django 5, DRF, and PostgreSQL API for accounts, licensing, payments (Stripe and Mercado Pago), and releases.',
@@ -182,7 +182,7 @@ const jobs: Array<Job> = [
         },
         {
           description:
-            'Unitecnologia (Mar 2014 - Sep 2014) — IT Technical Support and Junior Developer: support, client training, and database maintenance.'
+            'Unitecnologia (Mar 2014 - Sep 2014) — IT Technical Support: support, client training, and database maintenance.'
         },
         {
           description:

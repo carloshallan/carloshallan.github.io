@@ -34,7 +34,7 @@ const ptBR: typeof en = {
     highlights: {
       momo: {
         label: 'Momo:',
-        text: 'um aplicativo desktop para escritores que eu mesmo projetei, desenvolvi e publico, com Tauri, React, Django e sistema de pagamentos, e que já tem usuários pagantes.'
+        text: 'um aplicativo desktop para escritores que eu mesmo projetei, desenvolvi e publico, com Tauri, React, Django e sistema de pagamentos, e que já tem 222 usuários, entre eles clientes pagantes.'
       },
       pipelines: {
         label: 'Pipelines de produção:',

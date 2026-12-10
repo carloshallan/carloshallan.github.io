@@ -32,7 +32,7 @@ export default {
     highlights: {
       momo: {
         label: 'Momo:',
-        text: 'a commercial desktop app for novelists that I designed, built, and ship on my own — Tauri, React, Django, and payments — with a paying user base.'
+        text: 'a commercial desktop app for novelists that I designed, built, and ship on my own — Tauri, React, Django, and payments — with 222 users, including paying customers.'
       },
       pipelines: {
         label: 'Production pipelines:',
