@@ -40,7 +40,7 @@ export default {
       },
       business: {
         label: 'Business systems:',
-        text: 'a CRM for a VFX studio that replaced large spreadsheets and sped up internal processes by up to 70%.'
+        text: 'a CRM for a VFX studio that replaced large spreadsheets, integrated with Flow Production Tracking.'
       },
       desktop: {
         label: 'Desktop tools:',

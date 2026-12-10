@@ -75,8 +75,7 @@ const jobs: Array<Job> = [
           date: 'Jan 2024 - Dez 2024 (1 ano)',
           highlights: [
             'Substituí planilhas extensas por um CRM completo, que conduzi do design de UX até o deploy (React, TypeScript, Flask, MySQL, Docker e AWS).',
-            'Integrei o CRM ao Flow Production Tracking, o que facilitou a análise de custos.',
-            'Impacto: processos internos até 70% mais ágeis.'
+            'Integrei o CRM ao Flow Production Tracking, o que facilitou a análise de custos.'
           ]
         },
         {

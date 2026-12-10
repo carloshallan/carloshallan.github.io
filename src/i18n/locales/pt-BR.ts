@@ -42,7 +42,7 @@ const ptBR: typeof en = {
       },
       business: {
         label: 'Sistemas de negócio:',
-        text: 'um CRM para um estúdio de VFX que substituiu planilhas extensas e deixou os processos internos até 70% mais ágeis.'
+        text: 'um CRM para um estúdio de VFX que substituiu planilhas extensas, integrado ao Flow Production Tracking.'
       },
       desktop: {
         label: 'Ferramentas desktop:',

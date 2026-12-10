@@ -74,8 +74,7 @@ const jobs: Array<Job> = [
           date: 'Jan 2024 - Dec 2024 (1 year)',
           highlights: [
             'Replaced large spreadsheets with a full CRM, from UX design to deployment (React, TypeScript, Flask, MySQL, Docker, AWS).',
-            'Integrated it with Flow Production Tracking to make cost evaluation easier.',
-            'Impact: internal processes up to 70% faster.'
+            'Integrated it with Flow Production Tracking to make cost evaluation easier.'
           ]
         },
         {
