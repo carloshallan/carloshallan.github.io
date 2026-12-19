@@ -26,7 +26,7 @@ const education: Array<Education> = [
     state: 'incomplete',
     status: 'incomplete',
     description:
-      "I didn't finish the degree, but writing stayed with me, and today I publish my books as C.H. Blacksmith."
+      "I didn't finish the degree, but writing stayed with me: today I publish my books as C.H. Blacksmith and I'm a member of the Guarulhos Academy of Letters."
   }
 ]
 

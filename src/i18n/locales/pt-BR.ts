@@ -61,7 +61,6 @@ const ptBR: typeof en = {
       greeting: 'Sou',
       role: 'Escritor',
       craft: 'Autor artesão',
-      genres: 'Drama em suas várias faces',
       academy: 'Membro da Academia Guarulhense de Letras',
       seeBooks: 'ver meus livros',
       seeAbout: 'sobre o autor',
@@ -80,6 +79,7 @@ const ptBR: typeof en = {
     stats: {
       donated: { value: '250+', label: 'livros doados' },
       years: { value: '16+', label: 'anos escrevendo' },
+      written: { value: '11', label: 'livros escritos' },
       books: { value: '4', label: 'livros lançados' }
     },
     events: {
@@ -104,7 +104,8 @@ const ptBR: typeof en = {
         academy: {
           date: 'Dezembro de 2026',
           title: 'Academia Guarulhense de Letras',
-          text: 'Fui aprovado como membro efetivo da Academia Guarulhense de Letras, na cadeira nº 7, que tem como patrono Clovis Domingues. A posse é em 17 de dezembro de 2026.'
+          text: 'Tomei posse em 17 de dezembro de 2026 como membro efetivo da Academia Guarulhense de Letras, na cadeira nº 7, que tem como patrono Clovis Domingues.',
+          alt: 'C.H. Blacksmith com a medalha da Academia Guarulhense de Letras'
         }
       }
     },

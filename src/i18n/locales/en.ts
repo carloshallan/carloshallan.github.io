@@ -59,7 +59,6 @@ export default {
       greeting: "I'm",
       role: 'Novelist',
       craft: 'Craft author',
-      genres: 'Drama in its many faces',
       academy: 'Member of the Guarulhos Academy of Letters',
       seeBooks: 'see my books',
       seeAbout: 'about the author',
@@ -78,6 +77,7 @@ export default {
     stats: {
       donated: { value: '250+', label: 'books donated' },
       years: { value: '16+', label: 'years of writing' },
+      written: { value: '11', label: 'books written' },
       books: { value: '4', label: 'books released' }
     },
     events: {
@@ -102,7 +102,8 @@ export default {
         academy: {
           date: 'December 2026',
           title: 'Academia Guarulhense de Letras',
-          text: 'I was elected a full member of the Guarulhos Academy of Letters, in chair no. 7, whose patron is Clovis Domingues. The inauguration ceremony is on December 17, 2026.'
+          text: 'On December 17, 2026, I was inducted as a full member of the Guarulhos Academy of Letters, in chair no. 7, whose patron is Clovis Domingues.',
+          alt: 'C.H. Blacksmith holding the medal of the Guarulhos Academy of Letters'
         }
       }
     },

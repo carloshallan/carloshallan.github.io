@@ -12,8 +12,6 @@
           <span class="separator"> · </span>
           <span>{{ $t('writer.hero.craft') }}</span>
           <span class="separator"> · </span>
-          <span>{{ $t('writer.hero.genres') }}</span>
-          <span class="separator"> · </span>
           <span class="green">{{ $t('writer.hero.academy') }}</span>
         </div>
       </div>
