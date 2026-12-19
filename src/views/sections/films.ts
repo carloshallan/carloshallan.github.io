@@ -5,6 +5,24 @@ import type { Film } from '@/types'
 // exemplo, não me credita). As capas ficam em public/work/films
 const films: Array<Film> = [
   {
+    slug: 'the-new-yorker-100',
+    title: 'The New Yorker 100',
+    client: 'The New Yorker',
+    year: 2025,
+    role: 'Pipeline TD / Programming',
+    vimeo: '1077675704',
+    awards: [
+      { festival: 'Cannes Lions', result: 'Silver' },
+      {
+        festival: 'New York Festivals Advertising',
+        result: '1 Gold, 1 Bronze'
+      },
+      { festival: 'Commarts', result: '2 Gold' },
+      { festival: 'Creative Pool', result: 'Silver' },
+      { festival: 'Cresta Awards', result: 'Silver' }
+    ]
+  },
+  {
     slug: 'galinha-pintadinha-o-filme',
     title: 'Galinha Pintadinha – O Filme',
     client: 'Hype Animation · Bromélia Produções',
@@ -47,24 +65,6 @@ const films: Array<Film> = [
     year: 2026,
     role: 'Pipeline TD',
     vimeo: '948420958'
-  },
-  {
-    slug: 'the-new-yorker-100',
-    title: 'The New Yorker 100',
-    client: 'The New Yorker',
-    year: 2025,
-    role: 'Pipeline TD / Programming',
-    vimeo: '1077675704',
-    awards: [
-      { festival: 'Cannes Lions', result: 'Silver' },
-      {
-        festival: 'New York Festivals Advertising',
-        result: '1 Gold, 1 Bronze'
-      },
-      { festival: 'Commarts', result: '2 Gold' },
-      { festival: 'Creative Pool', result: 'Silver' },
-      { festival: 'Cresta Awards', result: 'Silver' }
-    ]
   },
   {
     slug: 'adc-awards-2025',
